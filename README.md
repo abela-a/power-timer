@@ -12,6 +12,7 @@ Double-click `Power Timer.bat`.
 - **When I close the lid** can be set to Do nothing, Sleep, Hibernate or Shut down.
 - Timeouts are in minutes. 0 means never.
 - **Preset** fills in: lid close does nothing, sleep after 3 minutes, hibernate 10 minutes later. Click **Apply** to save it.
+- **Windows default** fills in the Windows factory values for the active plan, read from the registry (for the Balanced plan usually: lid close sleeps, sleep after 30 minutes plugged in and 15 on battery, never hibernate). Click **Apply** to save it. Plans you created yourself use the Balanced defaults.
 - **Apply** saves the values, **Refresh** reloads what Windows currently uses, and **Advanced** opens Power Options.
 - Changes affect only the active power plan, which is shown at the top.
 
